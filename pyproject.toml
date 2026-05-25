@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mimo-data-pipeline"
+version = "0.1.0"
+description = "Scalable data processing pipeline with MiMo-powered intelligent transformation, validation, and anomaly detection"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
